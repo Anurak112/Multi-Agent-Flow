@@ -1,0 +1,15 @@
+{
+    "loop_interval_seconds": 300,
+    "max_retries": 3,
+    "require_100_percent_success": true,
+    "generate_strategic_report": true,
+    "active_boxes": [
+        "BOX1",
+        "BOX2",
+        "BOX3",
+        "BOX4",
+        "BOX5",
+        "BOX6"
+    ],
+    "admin_override": false
+}
